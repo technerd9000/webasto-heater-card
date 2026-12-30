@@ -7,12 +7,19 @@ heat exchanger. It only displays: it never switches anything.
 
 Not affiliated with or endorsed by Webasto.
 
-## Install with HACS
+## Install from the Marketplace
 
-1. In HACS, open the three-dot menu and choose **Custom repositories**.
-2. Enter `https://github.com/technerd9000/webasto-heater-card`, choose the type **Dashboard** and add it.
-3. Find **Webasto Heater Card** in HACS and download it. HACS also registers it with your dashboards.
+For Home Assistant 2026.11 or newer, which has the Marketplace built in.
+
+1. Go to **Settings** > **Marketplace** > **Add from link**. You may be asked to connect GitHub first.
+2. Enter `https://github.com/technerd9000/webasto-heater-card` and add it. If asked for the type, choose **Dashboard**.
+3. Open **Webasto Heater Card** in the Marketplace and select **Install**. This also registers it with your dashboards.
 4. Refresh the page. In the phone app, close the app fully and open it again.
+
+To remove it, open its page in the Marketplace and choose **Uninstall** in the three-dot menu.
+
+On older versions with [HACS](https://www.hacs.xyz), add the same link under **Custom repositories** with the type
+**Dashboard**, then download it.
 
 If you installed the card by hand before, first delete its `/local/webasto-heater-card.js` entry under Settings,
 Dashboards, three-dot menu, Resources, and delete the file from your `www` folder. Your dashboard needs no changes.
